@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Heritage — Authentic Flavors of Chhatrapati Sambhajinagar</title>
+  <meta name="description" content="Experience the finest authentic Maharashtrian and Mughlai cuisine at Spice Heritage, Chhatrapati Sambhajinagar. Book your table online and explore our curated menu.">
+  <meta name="keywords" content="restaurant, Chhatrapati Sambhajinagar, Aurangabad, Maharashtrian food, Mughlai cuisine, fine dining, book table">
+  <meta property="og:title" content="Spice Heritage — Authentic Flavors">
+  <meta property="og:description" content="Reserve your table at Chhatrapati Sambhajinagar's premier dining destination.">
+  <meta property="og:type" content="website">
+
+  <!-- ========== META PIXEL PLACEHOLDER ========== -->
+  <!-- 
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID_HERE');
+    fbq('track', 'PageView');
+  </script>
+  -->
+  <!-- ========== END META PIXEL ========== -->
+
+  <!-- ========== GA4 PLACEHOLDER ========== -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+  <!-- ========== END GA4 ========== -->
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwindcss.config = {
+      theme: {
+        extend: {
+          colors: {
+            terracotta: { 400: '#E8956A', 500: '#C75B39', 600: '#A8462B', 700: '#8B3520' },
+            charcoal: { 800: '#2D2D2D', 900: '#1A1A1A', 950: '#111111' },
+            cream: { 50: '#FFF8F0', 100: '#F5F0EB', 200: '#EDE4DA' },
+            gold: { 400: '#E8C07A', 500: '#D4A574', 600: '#B8894E' }
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-charcoal-950 text-cream-50 font-body antialiased overflow-x-hidden">
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <a href="#hero" class="font-display text-2xl sm:text-3xl font-bold text-cream-50 tracking-wide">
+        Spice<span class="text-terracotta-400">Heritage</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wider uppercase">
+        <a href="#menu" class="nav-link hover:text-terracotta-400 transition-colors">Menu</a>
+        <a href="#booking" class="nav-link hover:text-terracotta-400 transition-colors">Reserve</a>
+        <a href="#reviews" class="nav-link hover:text-terracotta-400 transition-colors">Reviews</a>
+        <a href="#booking" id="nav-cta-book" class="bg-terracotta-500 hover:bg-terracotta-600 text-white px-5 py-2.5 rounded-full transition-all hover:scale-105"
+          onclick="/* META PIXEL: fbq('track', 'InitiateCheckout'); */ /* GA4: gtag('event', 'begin_reservation'); */">
+          Book a Table
+        </a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden text-cream-50 p-2" aria-label="Open menu">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-charcoal-900/98 backdrop-blur-xl border-t border-white/5">
+      <div class="px-6 py-6 flex flex-col gap-4 text-center">
+        <a href="#menu" class="mobile-nav-link py-3 text-lg hover:text-terracotta-400 transition-colors">Menu</a>
+        <a href="#booking" class="mobile-nav-link py-3 text-lg hover:text-terracotta-400 transition-colors">Reserve</a>
+        <a href="#reviews" class="mobile-nav-link py-3 text-lg hover:text-terracotta-400 transition-colors">Reviews</a>
+        <a href="#booking" class="bg-terracotta-500 hover:bg-terracotta-600 text-white py-3 rounded-full text-lg font-semibold mt-2 transition-all"
+          onclick="/* META PIXEL: fbq('track', 'InitiateCheckout'); */">Book a Table</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('images/hero.png');">
+      <div class="absolute inset-0" style="background: linear-gradient(to bottom, rgba(17,17,17,0.85), rgba(17,17,17,0.5), #111111);"></div>
+    </div>
+    <!-- Fallback gradient (always visible as base layer) -->
+    <div class="absolute inset-0" style="background: linear-gradient(135deg, #111111 0%, #1A1A1A 40%, #3D1F14 100%); z-index: 0;"></div>
+    <div class="hero-particles absolute inset-0 pointer-events-none"></div>
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+      <p class="text-gold-400 font-medium tracking-[0.3em] uppercase text-sm mb-4 hero-fade-in">Chhatrapati Sambhajinagar's Finest</p>
+      <h1 class="font-display text-5xl sm:text-6xl md:text-8xl font-bold leading-tight mb-6 hero-fade-in hero-delay-1">
+        Where Every Bite <br><span class="text-terracotta-400 italic">Tells a Story</span>
+      </h1>
+      <p class="text-cream-200/80 text-lg sm:text-xl max-w-2xl mx-auto mb-10 hero-fade-in hero-delay-2">
+        Authentic Maharashtrian & Mughlai flavors crafted with heritage recipes, served in an unforgettable ambiance.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center hero-fade-in hero-delay-3">
+        <a href="#booking" id="hero-cta-book" class="bg-terracotta-500 hover:bg-terracotta-600 text-white px-10 py-4 rounded-full text-lg font-semibold transition-all hover:scale-105 hover:shadow-lg hover:shadow-terracotta-500/30"
+          onclick="/* META PIXEL: fbq('track', 'Lead'); */ /* GA4: gtag('event', 'hero_book_click'); */">
+          🍽️ Book a Table
+        </a>
+        <a href="#menu" id="hero-cta-menu" class="border-2 border-cream-200/30 hover:border-terracotta-400 text-cream-50 px-10 py-4 rounded-full text-lg font-semibold transition-all hover:scale-105"
+          onclick="/* GA4: gtag('event', 'hero_menu_click'); */">
+          Explore Menu
+        </a>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="w-6 h-6 text-cream-200/40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section id="menu" class="py-20 sm:py-28 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-terracotta-400 font-medium tracking-[0.25em] uppercase text-sm mb-3">Our Offerings</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold">Curated <span class="italic text-terracotta-400">Menu</span></h2>
+      </div>
+      <!-- Menu Tabs -->
+      <div id="menu-tabs" class="flex flex-wrap justify-center gap-3 mb-12">
+        <button class="menu-tab active" data-category="starters">🥗 Starters</button>
+        <button class="menu-tab" data-category="mains">🍛 Mains</button>
+        <button class="menu-tab" data-category="desserts">🍮 Desserts</button>
+        <button class="menu-tab" data-category="beverages">🥤 Beverages</button>
+      </div>
+      <!-- Menu Grid -->
+      <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ITEM MODAL ===== -->
+  <div id="menu-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" id="menu-modal-overlay"></div>
+    <div class="relative bg-charcoal-800 rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl transform scale-95 opacity-0 transition-all duration-300" id="menu-modal-content">
+      <img id="modal-img" src="" alt="" class="w-full h-56 sm:h-64 object-cover">
+      <button id="modal-close" class="absolute top-4 right-4 bg-black/50 hover:bg-black/70 text-white w-10 h-10 rounded-full flex items-center justify-center transition-colors text-xl">&times;</button>
+      <div class="p-6 sm:p-8">
+        <div class="flex items-start justify-between mb-3">
+          <h3 id="modal-title" class="font-display text-2xl font-bold"></h3>
+          <span id="modal-price" class="text-terracotta-400 font-bold text-xl whitespace-nowrap ml-4"></span>
+        </div>
+        <div id="modal-tags" class="flex flex-wrap gap-2 mb-4"></div>
+        <p id="modal-desc" class="text-cream-200/70 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BOOKING SECTION ===== -->
+  <section id="booking" class="py-20 sm:py-28 px-4 bg-gradient-to-b from-charcoal-950 via-charcoal-900 to-charcoal-950">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-terracotta-400 font-medium tracking-[0.25em] uppercase text-sm mb-3">Reservations</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold">Book Your <span class="italic text-terracotta-400">Table</span></h2>
+      </div>
+      <div class="bg-charcoal-800/60 backdrop-blur-md border border-white/5 rounded-3xl p-6 sm:p-10 shadow-2xl">
+        <form id="booking-form" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="guest-name" class="block text-sm font-medium text-cream-200/80 mb-2">Full Name</label>
+              <input type="text" id="guest-name" required placeholder="Your name" class="booking-input">
+            </div>
+            <div>
+              <label for="guest-phone" class="block text-sm font-medium text-cream-200/80 mb-2">Phone Number</label>
+              <input type="tel" id="guest-phone" required placeholder="+91 98XXX XXXXX" class="booking-input">
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="guest-date" class="block text-sm font-medium text-cream-200/80 mb-2">Date</label>
+              <input type="date" id="guest-date" required class="booking-input">
+            </div>
+            <div>
+              <label for="guest-time" class="block text-sm font-medium text-cream-200/80 mb-2">Preferred Time</label>
+              <select id="guest-time" required class="booking-input">
+                <option value="">Select time</option>
+                <option value="12:00">12:00 PM</option><option value="12:30">12:30 PM</option>
+                <option value="13:00">1:00 PM</option><option value="13:30">1:30 PM</option>
+                <option value="14:00">2:00 PM</option><option value="19:00">7:00 PM</option>
+                <option value="19:30">7:30 PM</option><option value="20:00">8:00 PM</option>
+                <option value="20:30">8:30 PM</option><option value="21:00">9:00 PM</option>
+                <option value="21:30">9:30 PM</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="guest-count" class="block text-sm font-medium text-cream-200/80 mb-2">Number of Guests</label>
+            <div class="flex items-center gap-4">
+              <button type="button" id="guests-dec" class="guest-counter-btn">−</button>
+              <span id="guest-count" class="text-2xl font-bold w-12 text-center">2</span>
+              <button type="button" id="guests-inc" class="guest-counter-btn">+</button>
+            </div>
+          </div>
+          <div>
+            <label for="special-req" class="block text-sm font-medium text-cream-200/80 mb-2">Special Requests <span class="text-cream-200/40">(optional)</span></label>
+            <textarea id="special-req" rows="3" placeholder="Birthday celebration, dietary needs..." class="booking-input resize-none"></textarea>
+          </div>
+          <!-- AI Suggestion Banner (hidden by default) -->
+          <div id="ai-suggestion" class="hidden bg-terracotta-500/15 border border-terracotta-500/30 rounded-2xl p-5">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🤖</span>
+              <div>
+                <p class="font-semibold text-terracotta-400 mb-1">AI Suggestion</p>
+                <p id="ai-suggestion-text" class="text-cream-200/80 text-sm"></p>
+                <div class="flex gap-3 mt-3">
+                  <button type="button" id="ai-accept" class="bg-terracotta-500 hover:bg-terracotta-600 text-white px-5 py-2 rounded-full text-sm font-medium transition-all">Accept</button>
+                  <button type="button" id="ai-decline" class="border border-cream-200/20 hover:border-cream-200/40 text-cream-200/70 px-5 py-2 rounded-full text-sm font-medium transition-all">No thanks</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button type="submit" id="booking-submit" class="w-full bg-terracotta-500 hover:bg-terracotta-600 text-white py-4 rounded-full text-lg font-semibold transition-all hover:scale-[1.02] hover:shadow-lg hover:shadow-terracotta-500/20"
+            onclick="/* META PIXEL: fbq('track', 'Schedule'); */ /* GA4: gtag('event', 'booking_submit'); */">
+            Confirm Reservation
+          </button>
+        </form>
+        <!-- Success message -->
+        <div id="booking-success" class="hidden text-center py-10">
+          <div class="text-6xl mb-4">🎉</div>
+          <h3 class="font-display text-3xl font-bold mb-3">Table Reserved!</h3>
+          <p class="text-cream-200/70 mb-6">We'll send a confirmation to your phone shortly.</p>
+          <button id="booking-reset" class="border-2 border-terracotta-500 text-terracotta-400 hover:bg-terracotta-500 hover:text-white px-8 py-3 rounded-full font-semibold transition-all">Book Another</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS SECTION ===== -->
+  <section id="reviews" class="py-20 sm:py-28 px-4 overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-terracotta-400 font-medium tracking-[0.25em] uppercase text-sm mb-3">Testimonials</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold">What Our <span class="italic text-terracotta-400">Guests</span> Say</h2>
+      </div>
+      <div class="relative">
+        <div id="reviews-track" class="flex gap-6 transition-transform duration-500 ease-out"></div>
+        <div class="flex justify-center gap-4 mt-10">
+          <button id="rev-prev" class="bg-charcoal-800 hover:bg-terracotta-500 border border-white/10 hover:border-terracotta-500 w-12 h-12 rounded-full flex items-center justify-center transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <button id="rev-next" class="bg-charcoal-800 hover:bg-terracotta-500 border border-white/10 hover:border-terracotta-500 w-12 h-12 rounded-full flex items-center justify-center transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-t border-white/5 py-14 px-4">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-10 text-center sm:text-left">
+      <div>
+        <h3 class="font-display text-2xl font-bold mb-3">Spice<span class="text-terracotta-400">Heritage</span></h3>
+        <p class="text-cream-200/50 text-sm leading-relaxed">Heritage recipes. Modern ambiance.<br>Chhatrapati Sambhajinagar.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold text-gold-400 mb-3 uppercase tracking-wider text-xs">Hours</h4>
+        <p class="text-cream-200/60 text-sm">Lunch: 12:00 PM – 3:00 PM</p>
+        <p class="text-cream-200/60 text-sm">Dinner: 7:00 PM – 11:00 PM</p>
+        <p class="text-cream-200/60 text-sm mt-1">Open all 7 days</p>
+      </div>
+      <div>
+        <h4 class="font-semibold text-gold-400 mb-3 uppercase tracking-wider text-xs">Contact</h4>
+        <p class="text-cream-200/60 text-sm">Near Bibi Ka Maqbara,</p>
+        <p class="text-cream-200/60 text-sm">Chhatrapati Sambhajinagar, MH</p>
+        <p class="text-cream-200/60 text-sm mt-1">+91 98XXX XXXXX</p>
+      </div>
+    </div>
+    <p class="text-center text-cream-200/20 text-xs mt-10">&copy; 2026 Spice Heritage. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== WHATSAPP CHATBOT WIDGET ===== -->
+  <div id="chatbot-widget" class="fixed bottom-6 right-6 z-50">
+    <!-- Chat window -->
+    <div id="chat-window" class="hidden absolute bottom-20 right-0 w-[340px] sm:w-[380px] rounded-3xl shadow-2xl overflow-hidden transform scale-90 opacity-0 transition-all duration-300 origin-bottom-right" style="background:#1e1e1e; border:1px solid rgba(255,255,255,0.1);">
+      <div class="bg-gradient-to-r from-green-600 to-green-700 p-4 flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-xl">🤖</div>
+        <div>
+          <p class="font-semibold text-white text-sm">Spice Heritage AI</p>
+          <p class="text-green-200/80 text-xs">Online • Typically replies instantly</p>
+        </div>
+        <button id="chat-close" class="ml-auto text-white/70 hover:text-white text-xl">&times;</button>
+      </div>
+      <div id="chat-messages" class="h-72 overflow-y-auto p-4 space-y-3 scroll-smooth"></div>
+      <div class="border-t border-white/5 p-3 flex gap-2">
+        <input type="text" id="chat-input" placeholder="Type a message..." class="flex-1 rounded-full px-4 py-2.5 text-sm focus:outline-none" style="background:#1A1A1A; border:1px solid rgba(255,255,255,0.1); color:#FFFFFF; caret-color:#FFFFFF;" onfocus="this.style.borderColor='rgba(199,91,57,0.5)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+        <button id="chat-send" class="bg-green-600 hover:bg-green-700 text-white w-10 h-10 rounded-full flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Floating Button -->
+    <button id="chat-toggle" class="chatbot-pulse bg-green-600 hover:bg-green-700 w-16 h-16 rounded-full flex items-center justify-center shadow-lg shadow-green-600/30 transition-all hover:scale-110" aria-label="Open chat"
+      onclick="/* META PIXEL: fbq('trackCustom', 'ChatbotOpen'); */ /* GA4: gtag('event', 'chatbot_open'); */">
+      <svg id="chat-icon-open" class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+      <svg id="chat-icon-close" class="w-7 h-7 text-white hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
